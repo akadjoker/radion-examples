@@ -1,0 +1,27 @@
+material "knight"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "knight.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+

@@ -1,0 +1,711 @@
+newmtl ___Default____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd wall_tex_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl ___Default____Standard__1
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd wall_tex_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl mav_body____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd mav_b_body.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl mav_light____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd mav_b_lit.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl mav_ring____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd mav_a_ring.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tank_top____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tank_top.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tank_side____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tank_side.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tower_side____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tow_rib_ a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tow_tex____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tw_tex_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl red_girder_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd red_girder_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl rebar____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd re_bar_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl sm_grate____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd grt_sm_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl hz_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd hz_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl panel____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd grt_sm_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl sm_cement_panel____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tw_tex_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl ring_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd ring_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pipe_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd pipe_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pipe_c____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd pipe_e.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pipe_b____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd pipe_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pipe_d____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd pipe_d.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl ring_a____Standard___0
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd ring_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl plan_d____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_d.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl plan_f____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_f.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl plan_g____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_g.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl plan_e____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_e.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crn_pan_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_i.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pan_b____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_c.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl grating____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd grt_sm_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl sm_pan_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd sm_pan_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl gravel_c____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd gravel_c.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl test_ground_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd test_ground_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pad_round_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd pad_big_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl gravel____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd gravel_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl concrete_pad____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd pad_pan_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl hill_mound_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd hill_mound_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl dirt_turnaround_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd road_loop_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl trench_surround____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd trench_surround.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl trench____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd trench_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl road_end____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd road_end.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl road_end_b____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd road_end_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl road_end_a____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd road_end_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl road_straight____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd road_st_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl concrete_edge____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd con_edge.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl trench_end____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd trench_end.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl truss____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd truss_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl fan_shaft____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd fan_housing_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl fan_blade_map
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd fan_blde.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl Material__55____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd fan_hub.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl truss_end____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd truss_end.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tow_tex____Standard___0
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tw_tex_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tower_side____Standard___0
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tow_rib_ a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl tower_cap____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tank_top.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl container_gry____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd container_gry_num.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl container_orn____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd container_orn_num.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl container_grn____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd container_grn_num.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl command_tower____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd command_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl rebar_b____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd re_bar_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl floor_top____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd ele_floor.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl elevator____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd yellow_girder_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl bottom_ele____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd ele_bot.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl grabbers____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd ele_support.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl light____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crane_light.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl rails____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd rail.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl container_hab____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd container_hab_num.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl phong1
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crn_pan_a____Standard___0
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_i.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl walkways____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd walkway_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl orig_strut_cage____Standard__1
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd yellow_girder_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl wall_nolite____Standard__2
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd wall_tex_b.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl ele_track____Standard__2
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd ele_track_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl stripe____Standard__2
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd tow_rib_c.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crane_clamp____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_clamp_a.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crane_wheel____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crane_wheel.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl orig_wheel_house____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd wheel_house.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crn_pan_a____Standard__1
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_i.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl pan_b____Standard__1
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crn_pan_c.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl orig_basket_map____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd basket_map.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crane_light____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crane_light.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+newmtl crane_light_b____Standard__
+illum 4
+Kd 0.000000 0.000000 0.000000
+Ka 0.000000 0.000000 0.000000
+Tf 1.00 1.00 1.00
+map_Kd crane_light.dds
+Ni 1.00
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000

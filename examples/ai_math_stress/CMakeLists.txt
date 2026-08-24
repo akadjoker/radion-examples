@@ -1,0 +1,3 @@
+add_executable(radion_demo_ai_math_stress main.cpp)
+target_link_libraries(radion_demo_ai_math_stress PRIVATE radion_ai)
+

@@ -1,0 +1,82 @@
+material "yaku_zombie_material"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "assets/models/zombie/model_textures/Yakuzombie_.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Normal"
+        {
+            slot Normal
+            type Static
+            file "assets/models/zombie/model_textures/Yakuzombie_normal.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "yifu"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "assets/models/zombie/model_textures/Yakuzombie_diffuse.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Normal"
+        {
+            slot Normal
+            type Static
+            file "assets/models/zombie/model_textures/Yakuzombie_normal.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+

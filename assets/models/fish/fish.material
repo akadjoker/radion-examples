@@ -1,0 +1,10 @@
+material "Material_0"
+{
+    flags [CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "steelhead.png" srgb true } }
+}
+

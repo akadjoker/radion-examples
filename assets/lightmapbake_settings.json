@@ -1,0 +1,11 @@
+{
+    "mesh": "models/room.obj",
+    "output": "room",
+    "unwrap": { "resolution": 512, "padding": 2, "texelsPerUnit": 8.0 },
+    "sun": { "azimuth": 130.0, "elevation": 45.0, "color": [1.0, 0.95, 0.85], "intensity": 1.0 },
+    "presets": [
+        { "name": "hard", "resolution": 512, "bias": 0.01, "ambient": 0.08, "filterRadius": 0.0, "sunAngularRadius": 0.0, "sampleCount": 1 },
+        { "name": "soft", "resolution": 512, "bias": 0.01, "ambient": 0.08, "filterRadius": 1.0, "sunAngularRadius": 2.0, "sampleCount": 16 },
+        { "name": "final", "resolution": 1024, "bias": 0.01, "ambient": 0.08, "filterRadius": 1.0, "sunAngularRadius": 3.0, "sampleCount": 32, "apply": true }
+    ]
+}

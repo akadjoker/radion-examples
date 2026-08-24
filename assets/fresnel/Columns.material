@@ -1,0 +1,29 @@
+material "RomanBath/ColumnMarble"
+{
+    flags [CastShadow, ReceiveShadow, Lit, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (0.4, 0, 0.5, 1.0)
+    }
+    textures
+    {
+        texture albedo { file "marble3.png" }
+        texture lightmap { file "RomanBathColumnsLightingMap.dds" }
+    }
+}
+
+material "RomanBath/ColumnBlock"
+{
+    flags [CastShadow, ReceiveShadow, Lit, Reflection, TwoSided]
+    properties
+    {
+        baseColor (0.7, 0.7, 0.7, 1)
+        surface (0.3, 0, 0.9, 1.0)
+    }
+    textures
+    {
+        texture albedo { file "stone1.jpg" }
+        texture lightmap { file "RomanBathColumnsLightingMap.dds" }
+    }
+}

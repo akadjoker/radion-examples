@@ -1,0 +1,5 @@
+# room.obj references this by mtllib but it was never checked in - no
+# texture info survived, so this is just a neutral diffuse colour to stop
+# ObjImporter falling back to its own default material.
+newmtl None_lightmap
+Kd 0.75 0.75 0.75

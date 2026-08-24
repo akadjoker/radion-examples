@@ -1,0 +1,29 @@
+material "RomanBath/MarbleFloor"
+{
+    flags [ReceiveShadow]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "marble2.jpg" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}
+
+material "RomanBath/PoolSidesLow"
+{
+    flags [ReceiveShadow]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "marble1.jpg" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}

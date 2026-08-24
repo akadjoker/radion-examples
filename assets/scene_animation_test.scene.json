@@ -1,0 +1,1292 @@
+{
+    "format": "radion-scene",
+    "scene": {
+        "activeCamera": 1,
+        "name": "Scene",
+        "objects": [
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "aspect": 1.7777777910232544,
+                        "far": 400.0,
+                        "fieldOfView": 55.0,
+                        "near": 0.10000000149011612,
+                        "orthographicSize": 10.0,
+                        "projection": "Perspective",
+                        "type": "Camera",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 1,
+                "name": "Camera",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        8.0,
+                        22.0
+                    ],
+                    "rotation": [
+                        -0.08980559557676315,
+                        0.0,
+                        0.0,
+                        0.9959592819213867
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "castShadows": true,
+                        "color": [
+                            1.0,
+                            0.9599999785423279,
+                            0.8799999952316284
+                        ],
+                        "height": 0.0,
+                        "innerAngle": 0.0,
+                        "intensity": 1.0,
+                        "lightType": "Directional",
+                        "outerAngle": 0.0,
+                        "range": 0.0,
+                        "type": "Light",
+                        "version": 1,
+                        "volumetric": false,
+                        "width": 0.0
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 2,
+                "name": "Sun",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "castShadows": false,
+                        "color": [
+                            0.30000001192092896,
+                            0.6000000238418579,
+                            1.0
+                        ],
+                        "height": 0.0,
+                        "innerAngle": 0.0,
+                        "intensity": 8.0,
+                        "lightType": "Point",
+                        "outerAngle": 0.0,
+                        "range": 14.0,
+                        "type": "Light",
+                        "version": 1,
+                        "volumetric": false,
+                        "width": 0.0
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 3,
+                "name": "Point",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        -6.0,
+                        5.0,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "castShadows": false,
+                        "color": [
+                            1.0,
+                            0.5,
+                            0.30000001192092896
+                        ],
+                        "height": 0.0,
+                        "innerAngle": 15.0,
+                        "intensity": 10.0,
+                        "lightType": "Spot",
+                        "outerAngle": 25.0,
+                        "range": 20.0,
+                        "type": "Light",
+                        "version": 1,
+                        "volumetric": false,
+                        "width": 0.0
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 4,
+                "name": "Spot",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        6.0,
+                        8.0,
+                        4.0
+                    ],
+                    "rotation": [
+                        -0.5257311463356018,
+                        0.0,
+                        0.0,
+                        0.8506508469581604
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.5,
+                                            0.5199999809265137,
+                                            0.550000011920929,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.8999999761581421,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                40.0,
+                                40.0,
+                                16.0,
+                                16.0,
+                                8.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Plane"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": true,
+                    "visible": true
+                },
+                "id": 5,
+                "name": "Ground",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.8500000238418579,
+                                            0.41999998688697815,
+                                            0.23999999463558197,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.5,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                1.600000023841858,
+                                1.600000023841858,
+                                1.600000023841858,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Box"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 6,
+                "name": "Box",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        -7.5,
+                        1.2000000476837158,
+                        4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.30000001192092896,
+                                            0.5799999833106995,
+                                            0.8500000238418579,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.5,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                1.0,
+                                16.0,
+                                24.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Sphere"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 7,
+                "name": "Sphere",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        -4.5,
+                        1.2000000476837158,
+                        4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.550000011920929,
+                                            0.800000011920929,
+                                            0.3499999940395355,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.5,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                0.699999988079071,
+                                1.7999999523162842,
+                                20.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Cylinder"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 8,
+                "name": "Cylinder",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        -1.5,
+                        1.2000000476837158,
+                        4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.8500000238418579,
+                                            0.75,
+                                            0.25,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.5,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                0.800000011920929,
+                                1.7999999523162842,
+                                20.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Cone"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 9,
+                "name": "Cone",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        1.5,
+                        1.2000000476837158,
+                        4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.6499999761581421,
+                                            0.3499999940395355,
+                                            0.800000011920929,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.5,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                0.5,
+                                1.399999976158142,
+                                8.0,
+                                20.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Capsule"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 10,
+                "name": "Capsule",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        4.5,
+                        1.2000000476837158,
+                        4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [
+                            {
+                                "material": {
+                                    "blend": "Opaque",
+                                    "cull": "Back",
+                                    "flags": [
+                                        "CastShadow",
+                                        "ReceiveShadow",
+                                        "Lit"
+                                    ],
+                                    "name": "",
+                                    "params": {
+                                        "baseColor": [
+                                            0.8999999761581421,
+                                            0.550000011920929,
+                                            0.699999988079071,
+                                            1.0
+                                        ],
+                                        "custom0": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "custom1": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "emissive": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "sequence": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "surface": [
+                                            0.5,
+                                            0.0,
+                                            0.5,
+                                            1.0
+                                        ],
+                                        "uvAnim": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                        ],
+                                        "uvTransform": [
+                                            1.0,
+                                            1.0,
+                                            0.0,
+                                            0.0
+                                        ]
+                                    },
+                                    "textures": []
+                                },
+                                "slot": 0
+                            }
+                        ],
+                        "mesh": {
+                            "file": "",
+                            "params": [
+                                0.8999999761581421,
+                                0.30000001192092896,
+                                24.0,
+                                12.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "Torus"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 11,
+                "name": "Torus",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        7.5,
+                        1.2000000476837158,
+                        4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 12,
+                "name": "SinbadCast",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [],
+                        "mesh": {
+                            "file": "sinbad.rmesh",
+                            "params": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "File"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    },
+                    {
+                        "active": true,
+                        "clip": "IdleBase",
+                        "clips": [
+                            "sinbad_IdleBase.ranim"
+                        ],
+                        "skeleton": "sinbad.rskel",
+                        "time": 0.0,
+                        "type": "Animator",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 13,
+                "name": "Idle",
+                "parent": 12,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        -6.0,
+                        0.0,
+                        -4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [],
+                        "mesh": {
+                            "file": "sinbad.rmesh",
+                            "params": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "File"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    },
+                    {
+                        "active": true,
+                        "clip": "RunBase",
+                        "clips": [
+                            "sinbad_RunBase.ranim"
+                        ],
+                        "skeleton": "sinbad.rskel",
+                        "time": 0.0,
+                        "type": "Animator",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 14,
+                "name": "Run",
+                "parent": 12,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        -2.0,
+                        0.0,
+                        -4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [],
+                        "mesh": {
+                            "file": "sinbad.rmesh",
+                            "params": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "File"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    },
+                    {
+                        "active": true,
+                        "clip": "Dance",
+                        "clips": [
+                            "sinbad_Dance.ranim"
+                        ],
+                        "skeleton": "sinbad.rskel",
+                        "time": 0.0,
+                        "type": "Animator",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 15,
+                "name": "Dance",
+                "parent": 12,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        2.0,
+                        0.0,
+                        -4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [],
+                        "mesh": {
+                            "file": "sinbad.rmesh",
+                            "params": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "File"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1
+                    },
+                    {
+                        "active": true,
+                        "clip": "SliceHorizontal",
+                        "clips": [
+                            "sinbad_SliceHorizontal.ranim"
+                        ],
+                        "skeleton": "sinbad.rskel",
+                        "time": 0.0,
+                        "type": "Animator",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 16,
+                "name": "Slice",
+                "parent": 12,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        6.0,
+                        0.0,
+                        -4.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            }
+        ]
+    },
+    "version": 1
+}

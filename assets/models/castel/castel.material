@@ -1,0 +1,224 @@
+material "Wall01"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Wall01.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "Wood01"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Wood01.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "Wood02"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Wood02.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "Floor02"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Floor02.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "Roof03"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Roof03.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "Wall02"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Wall02.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "Floor04"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/castel/textures/Floor04.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+

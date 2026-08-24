@@ -1,0 +1,33 @@
+material "object9SG"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.8, 0.8, 0.8, 1)
+        emissive (0, 0, 0, 1)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "BlackbT"
+        {
+            slot Albedo
+            type Static
+            file "BlackbT.bmp"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+

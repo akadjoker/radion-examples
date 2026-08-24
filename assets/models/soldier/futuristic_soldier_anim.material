@@ -1,0 +1,19 @@
+material "SF_Soldier_HelmetVisor"
+{
+    flags [Lit, CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "head_d.dds" } texture normal { file "head_n.dds" } texture surface { file "head_s.dds" } }
+}
+
+material "SF_Soldier_Body"
+{
+    flags [Lit, CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "body_d.dds" } texture normal { file "body_n.dds" } texture surface { file "body_s.dds" } }
+}

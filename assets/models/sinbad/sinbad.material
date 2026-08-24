@@ -1,0 +1,362 @@
+material "Sinbad/Body"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.62, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.05
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "sinbad_body.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "normal"
+        {
+            slot Normal
+            type Static
+            file "sinbad_body_n.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_body_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "Sinbad/Gold"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 0.78, 0.34, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.22, 1, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.028
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "sinbad_body.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "normal"
+        {
+            slot Normal
+            type Static
+            file "sinbad_body_n.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_body_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "Sinbad/Sheaths"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.75, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.031
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/sinbad/sinbad_clothes.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "normal"
+        {
+            slot Normal
+            type Static
+            file "sinbad_body_n.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_body_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "Sinbad/Clothes"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.85, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.052
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "sinbad_clothes.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "normal"
+        {
+            slot Normal
+            type Static
+            file "sinbad_clothes_n.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_clothes_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "Sinbad/Teeth"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.35, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.008
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "models/sinbad/sinbad_sword.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Normal"
+        {
+            slot Normal
+            type Static
+            file "models/sinbad/sinbad_sword_normal.png"
+            filter Linear
+            wrap Clamp
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_sword_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "Sinbad/Eyes"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.18, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.05
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "sinbad_body.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Normal"
+        {
+            slot Normal
+            type Static
+            file "models/sinbad/sinbad_body_n.png"
+            filter Linear
+            wrap Clamp
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_body_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "Sinbad/Spikes"
+{
+    flags [CastShadow, ReceiveShadow, Skinned, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (0.45, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0.05
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "sinbad_clothes.tga"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "normal"
+        {
+            slot Normal
+            type Static
+            file "sinbad_clothes_n.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "models/sinbad/sinbad_clothes_height.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+

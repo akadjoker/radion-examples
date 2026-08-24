@@ -1,0 +1,91 @@
+material "default"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/models/shdow_lightmap/shdow_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "None_lightmap"
+{
+    flags [CastShadow, Lit, Parallax]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0.005, 0, 0)
+    }
+
+    textures
+    {
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/models/shdow_lightmap/shdow_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/bricks2.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Normal"
+        {
+            slot Normal
+            type Static
+            file "textures/bricks2_normal.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Height"
+        {
+            slot Height
+            type Static
+            file "textures/bricks2_disp.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+

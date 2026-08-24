@@ -1,0 +1,324 @@
+material "textures/maxpayne/snowyasphalt03"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/SnowyAsphalt03.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick61a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick61a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall56a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall56a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall80"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall80.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall59a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall59a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall70"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall70.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wood17a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wood17a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wood26a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wood26a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick65a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick65a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick52a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick52a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick48a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick48a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall69"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall69.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+

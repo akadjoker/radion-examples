@@ -1,0 +1,334 @@
+{
+    "format": "radion-scene",
+    "renderSettings": {
+        "cascadeShadows": {
+            "angularDiameter": 0.0,
+            "bias": 0.10000000149011612,
+            "blend": true,
+            "blur": 1.0,
+            "casterExtrusion": 208.66062927246094,
+            "count": 4,
+            "cullFront": false,
+            "depthBiasConstant": 0.0,
+            "depthBiasSlope": 0.0,
+            "distance": 139.10708618164063,
+            "enabled": true,
+            "fadeStart": 0.800000011920929,
+            "lambda": 0.699999988079071,
+            "normalBias": 2.0,
+            "opacity": 1.0,
+            "pancakeSize": 20.0,
+            "quality": 2,
+            "resolution": 2048,
+            "splitOffsets": [
+                0.10000000149011612,
+                0.20000000298023224,
+                0.5
+            ],
+            "stabilize": true
+        },
+        "environmentProbe": {
+            "content": "SkyAndWorld",
+            "enabled": false,
+            "extents": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "farPlane": 1000.0,
+            "influenceRadius": 0.0,
+            "intensity": 1.0,
+            "interval": 0.5,
+            "nearPlane": 0.10000000149011612,
+            "position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "refresh": "Automatic",
+            "resolution": 64
+        },
+        "lensFlare": {
+            "debugOcclusion": false,
+            "enabled": false,
+            "occlusionRadius": 6.0,
+            "sunDistance": 100000.0
+        },
+        "lighting": {
+            "debugTiles": false,
+            "decalsEnabled": true,
+            "tiled": true,
+            "use25D": true
+        },
+        "particles": {
+            "texture": ""
+        },
+        "postProcess": {
+            "bloomSoftKnee": 0.05000000074505806,
+            "bloomStrength": 0.3499999940395355,
+            "bloomThreshold": 0.029999999329447746,
+            "enabled": true,
+            "exposure": 1.0,
+            "fxaaEdgeThreshold": 0.125,
+            "fxaaEdgeThresholdMin": 0.031199999153614044,
+            "fxaaSubpixel": 0.75,
+            "layers": [
+                {
+                    "effect": "Bloom",
+                    "enabled": true
+                },
+                {
+                    "effect": "ToneMap",
+                    "enabled": true
+                },
+                {
+                    "effect": "FXAA",
+                    "enabled": false
+                }
+            ],
+            "ssaoBias": 0.05000000074505806,
+            "ssaoBlur": false,
+            "ssaoDebug": false,
+            "ssaoDepthSigma": 80.0,
+            "ssaoEnabled": false,
+            "ssaoIntensity": 1.0,
+            "ssaoRadius": 2.0,
+            "ssaoSamples": 16,
+            "toneMap": "ACES"
+        },
+        "renderResolution": {
+            "height": 540,
+            "scale": 1.0,
+            "width": 960
+        },
+        "shadowAtlas": {
+            "biasConstant": 8.0,
+            "biasSlope": 2.5,
+            "maximumTileSize": 512,
+            "minimumTileSize": 64,
+            "point": true,
+            "pointBias": 0.003000000026077032,
+            "pointPriority": 2.0,
+            "size": 4096,
+            "spot": true,
+            "volumetricPriority": 4.0
+        },
+        "sky": {
+            "ambient": [
+                0.11999999731779099,
+                0.1599999964237213,
+                0.23999999463558197
+            ],
+            "ambientStrength": 3.6600000858306885,
+            "atmosphereExposure": 1.0,
+            "automaticSun": true,
+            "cloudColor": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "cloudCoverage": 0.5,
+            "cloudDensity": 0.5,
+            "cloudDirection": [
+                1.0,
+                0.0
+            ],
+            "cloudHeight": 2000.0,
+            "cloudScale": 0.0007999999797903001,
+            "cloudSpeed": 1.0,
+            "cloudsEnabled": false,
+            "cubemapName": "",
+            "enabled": true,
+            "intensity": 0.6499999761581421,
+            "lightSteps": 8,
+            "maximumElevation": 85.0,
+            "mie": 1.0,
+            "mieG": 0.7599999904632568,
+            "mode": 0,
+            "northOffset": 109.0,
+            "rayleigh": 1.0,
+            "sunAzimuth": 256.29998779296875,
+            "sunElevation": 71.52841186523438,
+            "sunFromSky": true,
+            "sunIntensity": 22.0,
+            "timeOfDay": 9.819999694824219,
+            "viewSteps": 16
+        },
+        "volumetric": {
+            "blurEnabled": true,
+            "debugFallback": false,
+            "maxDistance": 2000.0,
+            "pointDensity": 0.05000000074505806,
+            "pointEnabled": false,
+            "pointProxyIsCube": false,
+            "pointStrength": 1.0,
+            "rectDensity": 0.05000000074505806,
+            "rectEnabled": false,
+            "rectStrength": 1.0,
+            "samples": 16,
+            "scattering": 0.699999988079071,
+            "spotDensity": 0.03999999910593033,
+            "spotEnabled": false,
+            "spotStrength": 1.0,
+            "strength": 1.0,
+            "sunDensity": 0.05900000035762787,
+            "sunEnabled": true
+        }
+    },
+    "scene": {
+        "activeCamera": 1,
+        "culling": {
+            "dynamic": false,
+            "occlusion": true,
+            "static": true
+        },
+        "name": "Scene",
+        "objects": [
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "aspect": 1.8246614933013916,
+                        "far": 1000.0,
+                        "fieldOfView": 60.0,
+                        "near": 0.10000000149011612,
+                        "orthographicSize": 10.0,
+                        "projection": "Perspective",
+                        "type": "Camera",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": false,
+                    "static": false,
+                    "visible": false
+                },
+                "id": 1,
+                "name": "Camera",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        16.700000762939453,
+                        7.349999904632568,
+                        5.099999904632568
+                    ],
+                    "rotation": [
+                        -5.394511504164257e-10,
+                        0.713250458240509,
+                        -5.394511504164257e-10,
+                        0.7009092569351196
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "castShadows": true,
+                        "color": [
+                            1.0,
+                            0.9599999785423279,
+                            0.8799999952316284
+                        ],
+                        "height": 0.0,
+                        "innerAngle": 0.0,
+                        "intensity": 1.0,
+                        "lightType": "Directional",
+                        "outerAngle": 0.0,
+                        "range": 0.0,
+                        "type": "Light",
+                        "version": 1,
+                        "volumetric": false,
+                        "width": 0.0
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 2,
+                "name": "Sun",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        77.0999984741211,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.3610280752182007,
+                        0.6381050944328308,
+                        0.4596098065376282,
+                        -0.5012379288673401
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [],
+                        "mesh": {
+                            "file": "models/sponza/sponza.rmesh",
+                            "params": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "File"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1,
+                        "visibleInReflections": true
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": true,
+                    "visible": true
+                },
+                "id": 6,
+                "name": "sponza",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        0.10000000149011612,
+                        0.10000000149011612,
+                        0.10000000149011612
+                    ]
+                }
+            }
+        ]
+    },
+    "version": 1
+}

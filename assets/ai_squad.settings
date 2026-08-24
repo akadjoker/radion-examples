@@ -1,0 +1,99 @@
+{
+    "atlas": {
+        "biasConstant": 8.0,
+        "biasSlope": 2.5,
+        "maximumTileSize": 512,
+        "minimumTileSize": 64,
+        "pointBias": 0.003000000026077032,
+        "pointPriority": 2.0,
+        "size": 4096,
+        "volumetricPriority": 4.0
+    },
+    "cascades": {
+        "blend": true,
+        "casterExtrusion": 0.0,
+        "count": 3,
+        "cullFront": false,
+        "depthBiasConstant": 4.0,
+        "depthBiasSlope": 0.4090000092983246,
+        "distance": 459.739013671875,
+        "farFilterScale": 1.0,
+        "filterRadius": 0.0,
+        "filterTaps": 4,
+        "lambda": 0.8999999761581421,
+        "normalOffset": 1.1100000143051147,
+        "resolution": 2048,
+        "stabilize": true
+    },
+    "lighting": {
+        "tiled": true,
+        "use25D": true
+    },
+    "post": {
+        "bloomSoftKnee": 0.5,
+        "bloomStrength": 0.3499999940395355,
+        "bloomThreshold": 1.0,
+        "enabled": true,
+        "exposure": 1.0,
+        "fxaaEdgeThreshold": 0.125,
+        "fxaaEdgeThresholdMin": 0.031199999153614044,
+        "fxaaSubpixel": 0.75,
+        "ssaoBias": 0.05000000074505806,
+        "ssaoBlur": true,
+        "ssaoDepthSigma": 80.0,
+        "ssaoEnabled": false,
+        "ssaoIntensity": 1.0,
+        "ssaoRadius": 2.0,
+        "ssaoSamples": 16,
+        "toneMap": 2
+    },
+    "render": {
+        "height": 720,
+        "scale": 1.0,
+        "width": 1280
+    },
+    "sky": {
+        "ambient": [
+            0.11999999731779099,
+            0.1599999964237213,
+            0.23999999463558197
+        ],
+        "ambientStrength": 1.0,
+        "atmosphereExposure": 1.0,
+        "automaticSun": false,
+        "cloudColor": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "cloudCoverage": 0.5,
+        "cloudDensity": 0.5,
+        "cloudDirectionX": 1.0,
+        "cloudDirectionY": 0.0,
+        "cloudHeight": 2000.0,
+        "cloudScale": 0.0007999999797903001,
+        "cloudSpeed": 1.0,
+        "cloudsEnabled": false,
+        "cubemapName": "",
+        "enabled": true,
+        "intensity": 1.0,
+        "lightSteps": 8,
+        "maximumElevation": 65.0,
+        "mie": 1.0,
+        "mieG": 0.7599999904632568,
+        "mode": 0,
+        "northOffset": 0.0,
+        "rayleigh": 1.0,
+        "sunAzimuth": 130.0,
+        "sunElevation": 45.0,
+        "sunIntensity": 22.0,
+        "timeOfDay": 12.0,
+        "viewSteps": 16
+    },
+    "window": {
+        "height": 1403,
+        "width": 2560,
+        "x": 0,
+        "y": 37
+    }
+}

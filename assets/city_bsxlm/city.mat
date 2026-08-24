@@ -1,0 +1,576 @@
+material "textures/maxpayne/snowyasphalt03#lm0"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/SnowyAsphalt03.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city0.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick61a#lm1"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick61a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city1.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick61a#lm2"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick61a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city2.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall56a#lm2"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall56a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city2.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall80#lm2"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall80.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city2.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall80#lm3"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall80.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city3.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall80#lm4"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall80.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city4.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall59a#lm4"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall59a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city4.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall70#lm5"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall70.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city5.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wood17a#lm5"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wood17a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city5.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wood26a#lm5"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wood26a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city5.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick65a#lm6"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick65a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city6.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick52a#lm6"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick52a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city6.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick48a#lm6"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick48a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city6.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick48a#lm7"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick48a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city7.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall69#lm7"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall69.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "city7.tga"
+            filter Linear
+            wrap Clamp
+            generateMips true
+        }
+    }
+}
+

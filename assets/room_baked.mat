@@ -1,0 +1,68 @@
+material "default"
+{
+    flags [CastShadow]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "room_final.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+
+material "None_lightmap"
+{
+    flags [CastShadow]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        detailTiling 0
+        detailStrength 0
+        ambientStrength 0
+        diffuseStrength 0
+        flatLighting 0
+    }
+
+    textures
+    {
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "room_final.png"
+            filter Linear
+            wrap Clamp
+        }
+    }
+}
+

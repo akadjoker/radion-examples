@@ -1,0 +1,121 @@
+material "RomanBath/Default_Grey"
+{
+    flags [CastShadow, ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}
+
+material "RomanBath/PoolSidesHigh"
+{
+    flags [CastShadow, ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "marble1.jpg" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}
+
+material "RomanBath/StoneBlock"
+{
+    flags [CastShadow, ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "stone1.jpg" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}
+
+material "RomanBath/MainFloor"
+{
+    flags [CastShadow, ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "cfloor.png" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}
+
+material "RomanBath/OuterWallLow"
+{
+    flags [CastShadow, ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "wall3.jpg" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}
+
+material "RomanBath/BlueTile"
+{
+    flags [ ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (10.0, 10.0, 10.0, 0.1)
+        flatLighting 1
+        detailTiling 1
+        detailStrength 0.9
+    }
+    textures
+    {
+        texture albedo { file "bluetile.png" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+        texture detail
+        {
+            fps 12
+            loop true
+            frames
+            [
+                "caustic_0.png", "caustic_1.png", "caustic_2.png", "caustic_3.png",
+                "caustic_4.png", "caustic_5.png", "caustic_6.png", "caustic_7.png",
+                "caustic_8.png", "caustic_9.png", "caustic_10.png", "caustic_11.png",
+                "caustic_12.png", "caustic_13.png", "caustic_14.png", "caustic_15.png",
+                "caustic_16.png", "caustic_17.png", "caustic_18.png", "caustic_19.png",
+                "caustic_20.png", "caustic_21.png", "caustic_22.png", "caustic_23.png",
+                "caustic_24.png", "caustic_25.png", "caustic_26.png", "caustic_27.png",
+                "caustic_28.png", "caustic_29.png", "caustic_30.png", "caustic_31.png"
+            ]
+        }
+    }
+}
+
+material "RomanBath/RimSkirting"
+{
+    flags [CastShadow, ReceiveShadow, Reflection, TwoSided]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        flatLighting 1
+    }
+    textures
+    {
+        texture albedo { file "skirting.png" }
+        texture lightmap { file "RomanBathLightingMap.dds" }
+    }
+}

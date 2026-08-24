@@ -1,0 +1,27 @@
+material "civilian1"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        surface (1, 0, 0.5, 1)
+    }
+
+    textures
+    {
+        texture "albedo"
+        {
+            slot Albedo
+            type Static
+            file "civil01.jpg"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+

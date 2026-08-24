@@ -1,0 +1,40 @@
+material "Sinbad/Body"
+{
+    flags [CastShadow, ReceiveShadow]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+    }
+    textures { texture albedo { file "sinbad_body.tga" srgb true } }
+}
+
+material "Sinbad/Gold"
+{
+    flags [CastShadow, ReceiveShadow]
+    properties
+    {
+        baseColor (0.8, 0.8, 0.8, 1)
+    }
+    textures { texture albedo { file "sinbad_clothes.tga" srgb true } }
+}
+
+material "Sinbad/Sheaths"
+{
+    flags [CastShadow, ReceiveShadow]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+    }
+    textures { texture albedo { file "sinbad_sword.tga" srgb true } }
+}
+
+material "Sinbad/Clothes"
+{
+    flags [CastShadow, ReceiveShadow]
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+    }
+    textures { texture albedo { file "sinbad_clothes.tga" srgb true } }
+}
+

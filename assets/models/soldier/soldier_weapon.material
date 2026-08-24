@@ -1,0 +1,39 @@
+material "SF_Weapon_WeaponBody"
+{
+    flags [Lit, CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "weapon_d.dds" } texture normal { file "weapon_n.dds" } texture surface { file "weapon_s.dds" } }
+}
+
+material "SF_Weapon_Stabilization"
+{
+    flags [Lit, CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "weapon_d.dds" } texture normal { file "weapon_n.dds" } texture surface { file "weapon_s.dds" } }
+}
+
+material "SF_Weapon_Thursters"
+{
+    flags [Lit, CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "weapon_d.dds" } texture normal { file "weapon_n.dds" } texture surface { file "weapon_s.dds" } }
+}
+
+material "SF_Weapon_Holo"
+{
+    flags [Lit, CastShadow, ReceiveShadow, Skinned]
+    properties
+    {
+        baseColor (0.75, 0.75, 0.75, 1)
+    }
+    textures { texture albedo { file "weapon_i.dds" } texture surface { file "weapon_s.dds" } }
+}

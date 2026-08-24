@@ -1,0 +1,10 @@
+/build/
+/build_*/
+/bin/
+/lib/
+*.o
+*.a
+*.so
+imgui.ini
+*.ini
+Testing/

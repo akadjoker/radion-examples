@@ -1,0 +1,921 @@
+material "leaf"
+{
+    flags [CastShadow, ReceiveShadow, TwoSided, AlphaTest, Lit]
+    blendMode Opaque
+    cullMode None
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_thorn_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_thorn_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "sponza_thorn_ddn"
+        {
+            slot Normal
+            type Static
+            file "sponza_thorn_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "vase_round"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "vase_round"
+        {
+            slot Albedo
+            type Static
+            file "vase_round.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "vase_round_ddn"
+        {
+            slot Normal
+            type Static
+            file "vase_round_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "Material__57"
+{
+    flags [CastShadow, ReceiveShadow, TwoSided, AlphaTest, Lit]
+    blendMode Opaque
+    cullMode None
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "vase_plant"
+        {
+            slot Albedo
+            type Static
+            file "vase_plant.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "Material__298"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "background"
+        {
+            slot Albedo
+            type Static
+            file "background.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "background_ddn"
+        {
+            slot Normal
+            type Static
+            file "background_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "bricks"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "spnza_bricks_a_diff"
+        {
+            slot Albedo
+            type Static
+            file "spnza_bricks_a_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "spnza_bricks_a_ddn"
+        {
+            slot Normal
+            type Static
+            file "spnza_bricks_a_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+        texture "spnza_bricks_a_spec"
+        {
+            slot Surface
+            type Static
+            file "spnza_bricks_a_spec.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "arch"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_arch_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_arch_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "ceiling"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_ceiling_a_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_ceiling_a_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "column_a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_column_a_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_column_a_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "sponza_column_a_ddn"
+        {
+            slot Normal
+            type Static
+            file "sponza_column_a_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "floor"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_floor_a_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_floor_a_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "column_c"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_column_c_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_column_c_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "sponza_column_c_ddn"
+        {
+            slot Normal
+            type Static
+            file "sponza_column_c_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "details"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_details_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_details_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "column_b"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_column_b_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_column_b_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "sponza_column_b_ddn"
+        {
+            slot Normal
+            type Static
+            file "sponza_column_b_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "Material__47"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (1, 1, 1, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+}
+
+material "flagpole"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_flagpole_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_flagpole_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "fabric_e"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.9759, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_fabric_green_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_fabric_green_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "fabric_d"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.9759, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_fabric_blue_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_fabric_blue_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "fabric_a"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.9759, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_fabric_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_fabric_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "fabric_g"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.9759, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_curtain_blue_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_curtain_blue_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "fabric_c"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.9759, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_curtain_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_curtain_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "fabric_f"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.9759, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_curtain_green_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_curtain_green_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "chain"
+{
+    flags [CastShadow, ReceiveShadow, TwoSided, AlphaTest, Lit]
+    blendMode Opaque
+    cullMode None
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "chain_texture"
+        {
+            slot Albedo
+            type Static
+            file "chain_texture.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "chain_texture_ddn"
+        {
+            slot Normal
+            type Static
+            file "chain_texture_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "vase_hanging"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "vase_hanging"
+        {
+            slot Albedo
+            type Static
+            file "vase_hanging.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+
+material "vase"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "vase_dif"
+        {
+            slot Albedo
+            type Static
+            file "vase_dif.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "vase_ddn"
+        {
+            slot Normal
+            type Static
+            file "vase_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "Material__25"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "lion"
+        {
+            slot Albedo
+            type Static
+            file "lion.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+        texture "lion_ddn"
+        {
+            slot Normal
+            type Static
+            file "lion_ddn.tga"
+            filter Anisotropic
+            wrap Repeat
+            srgb false
+            generateMips true
+        }
+    }
+}
+
+material "roof"
+{
+    flags [CastShadow, ReceiveShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.588, 0.588, 0.588, 1)
+        emissive (0, 0, 0, 1)
+        surface (0.408248, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "sponza_roof_diff"
+        {
+            slot Albedo
+            type Static
+            file "sponza_roof_diff.png"
+            filter Anisotropic
+            wrap Repeat
+            srgb true
+            generateMips true
+        }
+    }
+}
+

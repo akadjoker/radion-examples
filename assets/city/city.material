@@ -1,0 +1,501 @@
+material "textures/maxpayne/snowyasphalt03"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (0.813725, 0.749904, 0.749904, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0.05, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/landscape/base.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Normal"
+        {
+            slot Normal
+            type Static
+            file "textures/landscape/base_nor.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick61a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick61a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall56a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall56a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall80"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall80.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall59a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall59a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall70"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall70.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wood17a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wood17a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wood26a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wood26a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick65a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick65a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick52a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick52a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/brick48a"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Brick48a.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+
+material "textures/maxpayne/wall69"
+{
+    flags [CastShadow, Lit]
+    blendMode Opaque
+    cullMode Back
+
+    properties
+    {
+        baseColor (1, 1, 1, 1)
+        emissive (0, 0, 0, 0)
+        surface (1, 0, 0.5, 1)
+        uvTransform (1, 1, 0, 0)
+        uvAnim (0, 0, 0, 0)
+        sequence (0, 0, 0, 0)
+        custom0 (0, 0, 0, 0)
+        custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "textures/maxpayne/Wall69.jpg"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+        texture "Lightmap"
+        {
+            slot Lightmap
+            type Static
+            file "/media/projectos/projects/cpp/Radion/assets/city/city_lightmap/city_lightmap.png"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
+}
+

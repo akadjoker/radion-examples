@@ -1,0 +1,220 @@
+{
+    "format": "radion-scene",
+    "renderSettings": {
+        "cascadeShadows": {
+            "blend": true,
+            "casterExtrusion": 417.32757568359375,
+            "count": 3,
+            "cullFront": false,
+            "depthBiasConstant": 4.0,
+            "depthBiasSlope": 2.0,
+            "distance": 278.2183837890625,
+            "farFilterScale": 2.5,
+            "filterRadius": 0.5,
+            "filterTaps": 8,
+            "lambda": 0.8999999761581421,
+            "normalOffset": 1.5,
+            "resolution": 512,
+            "stabilize": true
+        },
+        "lensFlare": {
+            "debugOcclusion": false,
+            "enabled": true,
+            "occlusionRadius": 6.0,
+            "sunDistance": 100000.0
+        },
+        "postProcess": {
+            "bloomSoftKnee": 0.05000000074505806,
+            "bloomStrength": 0.3499999940395355,
+            "bloomThreshold": 0.029999999329447746,
+            "enabled": false,
+            "exposure": 1.0,
+            "fxaaEdgeThreshold": 0.125,
+            "fxaaEdgeThresholdMin": 0.031199999153614044,
+            "fxaaSubpixel": 0.75,
+            "layers": [
+                {
+                    "effect": "Bloom",
+                    "enabled": true
+                },
+                {
+                    "effect": "ToneMap",
+                    "enabled": true
+                },
+                {
+                    "effect": "FXAA",
+                    "enabled": false
+                }
+            ],
+            "ssaoBias": 0.05000000074505806,
+            "ssaoBlur": false,
+            "ssaoDepthSigma": 80.0,
+            "ssaoEnabled": false,
+            "ssaoIntensity": 1.0,
+            "ssaoRadius": 2.0,
+            "ssaoSamples": 16,
+            "toneMap": "ACES"
+        },
+        "shadowAtlas": {
+            "biasConstant": 8.0,
+            "biasSlope": 2.5,
+            "maximumTileSize": 512,
+            "minimumTileSize": 64,
+            "pointBias": 0.003000000026077032,
+            "pointPriority": 2.0,
+            "size": 4096,
+            "volumetricPriority": 4.0
+        }
+    },
+    "scene": {
+        "activeCamera": 1,
+        "name": "Scene",
+        "objects": [
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "aspect": 1.8246614933013916,
+                        "far": 1000.0,
+                        "fieldOfView": 60.0,
+                        "near": 0.10000000149011612,
+                        "orthographicSize": 10.0,
+                        "projection": "Perspective",
+                        "type": "Camera",
+                        "version": 1
+                    }
+                ],
+                "flags": {
+                    "active": false,
+                    "static": false,
+                    "visible": false
+                },
+                "id": 1,
+                "name": "Camera",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        16.700000762939453,
+                        7.349999904632568,
+                        5.099999904632568
+                    ],
+                    "rotation": [
+                        -0.1549079269170761,
+                        -0.5632270574569702,
+                        -0.10846768319606781,
+                        0.8043715953826904
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "castShadows": false,
+                        "color": [
+                            1.0,
+                            0.9599999785423279,
+                            0.8799999952316284
+                        ],
+                        "height": 0.0,
+                        "innerAngle": 0.0,
+                        "intensity": 1.0,
+                        "lightType": "Directional",
+                        "outerAngle": 0.0,
+                        "range": 0.0,
+                        "type": "Light",
+                        "version": 1,
+                        "volumetric": false,
+                        "width": 0.0
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 2,
+                "name": "Sun",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        57.849998474121094,
+                        0.0
+                    ],
+                    "rotation": [
+                        -0.6569522023200989,
+                        0.26672080159187317,
+                        0.268767386674881,
+                        0.6519493460655212
+                    ],
+                    "scale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "components": [
+                    {
+                        "active": true,
+                        "materialOverrides": [],
+                        "mesh": {
+                            "file": "models/sponza/sponza.rmesh",
+                            "params": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "source": "File"
+                        },
+                        "type": "MeshRenderer",
+                        "version": 1,
+                        "visibleInReflections": true
+                    }
+                ],
+                "flags": {
+                    "active": true,
+                    "static": false,
+                    "visible": true
+                },
+                "id": 6,
+                "name": "sponza",
+                "parent": null,
+                "tag": "",
+                "transform": {
+                    "position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "rotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "scale": [
+                        0.10000000149011612,
+                        0.10000000149011612,
+                        0.10000000149011612
+                    ]
+                }
+            }
+        ]
+    },
+    "version": 1
+}
