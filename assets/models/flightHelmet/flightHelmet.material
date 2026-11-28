@@ -1,0 +1,52 @@
+material "GlassPlasticMat" {
+    color            = (0.75, 0.75, 0.75, 1)
+    albedo           = "models/flightHelmet/flightHelmet_textures/embedded_3534452.png"
+    metallic         = 1
+    orm              = "models/flightHelmet/flightHelmet_textures/embedded_6312970.png"
+    occlusion        = "models/flightHelmet/flightHelmet_textures/embedded_6312970.png"
+    normal           = "models/flightHelmet/flightHelmet_textures/embedded_11073658.png"
+}
+
+material "LensesMat" {
+    queue            = Transparent
+    transparency     = Cutout
+    lit              = false
+    cast_shadow      = false
+    receive_shadow   = false
+    albedo           = "models/flightHelmet/flightHelmet_textures/embedded_14258804.png"
+    metallic         = 0.065
+    roughness        = 0.785
+    orm              = "models/flightHelmet/flightHelmet_textures/embedded_15084131.png"
+    occlusion        = "models/flightHelmet/flightHelmet_textures/embedded_15084131.png"
+    emission_color   = (0.965686, 0.889946, 0.889946)
+    emission_energy  = 4.4
+    normal           = "models/flightHelmet/flightHelmet_textures/embedded_15857723.png"
+    normal_scale     = 8
+}
+
+material "LeatherPartsMat" {
+    color            = (0.75, 0.75, 0.75, 1)
+    albedo           = "models/flightHelmet/flightHelmet_textures/embedded_15875528.png"
+    metallic         = 1
+    orm              = "models/flightHelmet/flightHelmet_textures/embedded_21223830.png"
+    occlusion        = "models/flightHelmet/flightHelmet_textures/embedded_21223830.png"
+    normal           = "models/flightHelmet/flightHelmet_textures/embedded_26630690.png"
+}
+
+material "MetalPartsMat" {
+    color            = (0.75, 0.75, 0.75, 1)
+    albedo           = "models/flightHelmet/flightHelmet_textures/embedded_32338764.png"
+    metallic         = 1
+    orm              = "models/flightHelmet/flightHelmet_textures/embedded_35329449.png"
+    occlusion        = "models/flightHelmet/flightHelmet_textures/embedded_35329449.png"
+    normal           = "models/flightHelmet/flightHelmet_textures/embedded_38989440.png"
+}
+
+material "RubberWoodMat" {
+    color            = (0.75, 0.75, 0.75, 1)
+    albedo           = "models/flightHelmet/flightHelmet_textures/embedded_42703209.png"
+    metallic         = 1
+    orm              = "models/flightHelmet/flightHelmet_textures/embedded_46678059.png"
+    occlusion        = "models/flightHelmet/flightHelmet_textures/embedded_46678059.png"
+    normal           = "models/flightHelmet/flightHelmet_textures/embedded_51196481.png"
+}

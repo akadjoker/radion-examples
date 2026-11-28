@@ -1,0 +1,15 @@
+material "Material_MR" {
+    color            = (0.75, 0.75, 0.75, 1)
+    albedo           = "models/DamagedHelmet/glTF/Default_albedo.jpg"
+    metallic         = 0.03
+    roughness        = 0.693
+    orm              = "models/DamagedHelmet/glTF/Default_metalRoughness.jpg"
+    occlusion        = "models/DamagedHelmet/glTF/Default_AO.jpg"
+    ao_strength      = 0.261
+    emission_color   = (1, 1, 1)
+    emission_energy  = 9.75
+    emission         = "models/DamagedHelmet/glTF/Default_emissive.jpg"
+    normal           = "models/DamagedHelmet/glTF/Default_normal.jpg"
+    normal_scale     = 0.684
+    height_scale     = 0.094
+}

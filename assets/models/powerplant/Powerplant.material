@@ -34,6 +34,19 @@ material "___Default____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "wall_tex_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "___Default____Standard__1"
@@ -52,6 +65,19 @@ material "___Default____Standard__1"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "wall_tex_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -72,6 +98,19 @@ material "mav_body____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "mav_b_body.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "mav_light____Standard__"
@@ -90,6 +129,19 @@ material "mav_light____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "mav_b_lit.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -110,6 +162,19 @@ material "mav_ring____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "mav_a_ring.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "tank_top____Standard__"
@@ -128,6 +193,19 @@ material "tank_top____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tank_top.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -148,6 +226,19 @@ material "tank_side____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tank_side.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "tower_side____Standard__"
@@ -166,6 +257,19 @@ material "tower_side____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tow_rib_ a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -186,6 +290,19 @@ material "tow_tex____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tw_tex_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "red_girder_a____Standard__"
@@ -204,6 +321,19 @@ material "red_girder_a____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "red_girder_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -224,6 +354,19 @@ material "rebar____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "re_bar_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "sm_grate____Standard__"
@@ -242,6 +385,19 @@ material "sm_grate____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "grt_sm_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -262,6 +418,19 @@ material "hz_a____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "hz_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "panel____Standard__"
@@ -280,6 +449,19 @@ material "panel____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "grt_sm_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -300,6 +482,19 @@ material "sm_cement_panel____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tw_tex_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "ring_a____Standard__"
@@ -318,6 +513,19 @@ material "ring_a____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "ring_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -338,6 +546,19 @@ material "pipe_a____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "pipe_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "pipe_c____Standard__"
@@ -356,6 +577,19 @@ material "pipe_c____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "pipe_e.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -376,6 +610,19 @@ material "pipe_b____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "pipe_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "pipe_d____Standard__"
@@ -394,6 +641,19 @@ material "pipe_d____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "pipe_d.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -414,6 +674,19 @@ material "ring_a____Standard___0"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "ring_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "plan_d____Standard__"
@@ -432,6 +705,19 @@ material "plan_d____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_d.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -452,6 +738,19 @@ material "plan_f____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_f.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "plan_g____Standard__"
@@ -470,6 +769,19 @@ material "plan_g____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_g.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -490,6 +802,19 @@ material "plan_e____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_e.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "crn_pan_a____Standard__"
@@ -508,6 +833,19 @@ material "crn_pan_a____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_i.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -528,6 +866,19 @@ material "pan_b____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_c.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "grating____Standard__"
@@ -546,6 +897,19 @@ material "grating____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "grt_sm_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -566,6 +930,19 @@ material "sm_pan_a____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "sm_pan_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "gravel_c____Standard__"
@@ -584,6 +961,19 @@ material "gravel_c____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "gravel_c.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -604,6 +994,19 @@ material "test_ground_a____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "test_ground_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "pad_round_a____Standard__"
@@ -622,6 +1025,19 @@ material "pad_round_a____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "pad_big_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -642,6 +1058,19 @@ material "gravel____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "gravel_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "concrete_pad____Standard__"
@@ -660,6 +1089,19 @@ material "concrete_pad____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "pad_pan_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -680,6 +1122,19 @@ material "hill_mound_a____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "hill_mound_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "dirt_turnaround_a____Standard__"
@@ -698,6 +1153,19 @@ material "dirt_turnaround_a____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "road_loop_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -718,6 +1186,19 @@ material "trench_surround____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "trench_surround.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "trench____Standard__"
@@ -736,6 +1217,19 @@ material "trench____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "trench_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -756,6 +1250,19 @@ material "road_end____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "road_end.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "road_end_b____Standard__"
@@ -774,6 +1281,19 @@ material "road_end_b____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "road_end_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -794,6 +1314,19 @@ material "road_end_a____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "road_end_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "road_straight____Standard__"
@@ -812,6 +1345,19 @@ material "road_straight____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "road_st_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -832,6 +1378,19 @@ material "concrete_edge____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "con_edge.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "trench_end____Standard__"
@@ -850,6 +1409,19 @@ material "trench_end____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "trench_end.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -870,6 +1442,19 @@ material "truss____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "truss_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "fan_shaft____Standard__"
@@ -888,6 +1473,19 @@ material "fan_shaft____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "fan_housing_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -908,6 +1506,19 @@ material "fan_blade_map"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "fan_blde.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "Material__55____Standard__"
@@ -926,6 +1537,19 @@ material "Material__55____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "fan_hub.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -946,6 +1570,19 @@ material "truss_end____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "truss_end.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "tow_tex____Standard___0"
@@ -964,6 +1601,19 @@ material "tow_tex____Standard___0"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tw_tex_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -984,6 +1634,19 @@ material "tower_side____Standard___0"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tow_rib_ a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "tower_cap____Standard__"
@@ -1002,6 +1665,19 @@ material "tower_cap____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tank_top.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1022,6 +1698,19 @@ material "container_gry____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "container_gry_num.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "container_orn____Standard__"
@@ -1040,6 +1729,19 @@ material "container_orn____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "container_orn_num.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1060,6 +1762,19 @@ material "container_grn____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "container_grn_num.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "command_tower____Standard__"
@@ -1078,6 +1793,19 @@ material "command_tower____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "command_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1098,6 +1826,19 @@ material "rebar_b____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "re_bar_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "floor_top____Standard__"
@@ -1116,6 +1857,19 @@ material "floor_top____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "ele_floor.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1136,6 +1890,19 @@ material "elevator____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "yellow_girder_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "bottom_ele____Standard__"
@@ -1154,6 +1921,19 @@ material "bottom_ele____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "ele_bot.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1174,6 +1954,19 @@ material "grabbers____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "ele_support.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "light____Standard__"
@@ -1192,6 +1985,19 @@ material "light____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crane_light.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1212,6 +2018,19 @@ material "rails____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "rail.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "container_hab____Standard__"
@@ -1230,6 +2049,19 @@ material "container_hab____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "container_hab_num.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1250,6 +2082,19 @@ material "phong1"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "crn_pan_a____Standard___0"
@@ -1268,6 +2113,19 @@ material "crn_pan_a____Standard___0"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_i.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1288,6 +2146,19 @@ material "walkways____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "walkway_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "orig_strut_cage____Standard__1"
@@ -1306,6 +2177,19 @@ material "orig_strut_cage____Standard__1"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "yellow_girder_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1326,6 +2210,19 @@ material "wall_nolite____Standard__2"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "wall_tex_b.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "ele_track____Standard__2"
@@ -1344,6 +2241,19 @@ material "ele_track____Standard__2"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "ele_track_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1364,6 +2274,19 @@ material "stripe____Standard__2"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "tow_rib_c.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "crane_clamp____Standard__"
@@ -1382,6 +2305,19 @@ material "crane_clamp____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_clamp_a.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1402,6 +2338,19 @@ material "crane_wheel____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crane_wheel.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "orig_wheel_house____Standard__"
@@ -1420,6 +2369,19 @@ material "orig_wheel_house____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "wheel_house.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1440,6 +2402,19 @@ material "crn_pan_a____Standard__1"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_i.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "pan_b____Standard__1"
@@ -1458,6 +2433,19 @@ material "pan_b____Standard__1"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crn_pan_c.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
@@ -1478,6 +2466,19 @@ material "orig_basket_map____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "basket_map.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "crane_light____Standard__"
@@ -1497,6 +2498,19 @@ material "crane_light____Standard__"
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
     }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crane_light.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
+    }
 }
 
 material "crane_light_b____Standard__"
@@ -1515,6 +2529,19 @@ material "crane_light_b____Standard__"
         sequence (0, 0, 0, 0)
         custom0 (0, 0, 0, 0)
         custom1 (0, 0, 0, 0)
+    }
+
+    textures
+    {
+        texture "Albedo"
+        {
+            slot Albedo
+            type Static
+            file "crane_light.dds"
+            filter Anisotropic
+            wrap Repeat
+            generateMips true
+        }
     }
 }
 
